@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RBZ Terapias - Mapas Mentais e Leituras Espirituais</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-section">
+                <img src="https://photos.icloud.com/shared/album/087bwJpMHPmtW0tJQqamsd0zg" alt="Logo RBZ Terapias" class="logo">
+                <h1>RBZ Terapias</h1>
+                <p class="tagline">Conexão com a Alma</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Welcome Section -->
+            <section class="welcome">
+                <div class="welcome-text">
+                    <h2>Bem-vindo ao Mundo dos Mapas Espirituais</h2>
+                    <p>Discover your path to self-knowledge and spiritual transformation with Rochana Balestrin Zanatta</p>
+                </div>
+                <div class="welcome-photo">
+                    <img src="https://photos.icloud.com/shared/album/03fjPMBC1Yzy9GcTadI9vgmqA" alt="Rochana Balestrin Zanatta">
+                </div>
+            </section>
+
+            <!-- Questionnaire Section -->
+            <section class="questionnaire">
+                <h2>Descubra Qual Mapa é Ideal Para Você</h2>
+                <p class="subtitle">Responda estas 7 perguntas para encontrar o mapa perfeito:</p>
+                
+                <form id="mapForm" class="form-container">
+                    <!-- Question 1 -->
+                    <div class="form-group">
+                        <label>1. Qual é sua faixa etária?</label>
+                        <select name="age" required>
+                            <option value="">Selecione...</option>
+                            <option value="18-25">18 a 25 anos</option>
+                            <option value="26-35">26 a 35 anos</option>
+                            <option value="36-50">36 a 50 anos</option>
+                            <option value="50+">Acima de 50 anos</option>
+                        </select>
+                    </div>
+
+                    <!-- Question 2 -->
+                    <div class="form-group">
+                        <label>2. Você está passando por alguma transição na vida?</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="transition" value="sim"> Sim, uma grande mudança</label>
+                            <label><input type="radio" name="transition" value="talvez"> Talvez, pequenas mudanças</label>
+                            <label><input type="radio" name="transition" value="nao"> Não, vida estável</label>
+                        </div>
+                    </div>
+
+                    <!-- Question 3 -->
+                    <div class="form-group">
+                        <label>3. Qual é sua maior curiosidade agora?</label>
+                        <select name="curiosity" required>
+                            <option value="">Selecione...</option>
+                            <option value="espiritualidade">Espiritualidade e energia</option>
+                            <option value="numerologia">Numerologia</option>
+                            <option value="relacionamento">Relacionamentos</option>
+                            <option value="prosperity">Prosperidade e dinheiro</option>
+                            <option value="bem-estar">Bem-estar geral</option>
+                        </select>
+                    </div>
+
+                    <!-- Question 4 -->
+                    <div class="form-group">
+                        <label>4. Você busca entender melhor seus relacionamentos?</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="relacionamento" value="sim"> Sim, muito</label>
+                            <label><input type="radio" name="relacionamento" value="um-pouco"> Um pouco</label>
+                            <label><input type="radio" name="relacionamento" value="nao"> Não é prioridade</label>
+                        </div>
+                    </div>
+
+                    <!-- Question 5 -->
+                    <div class="form-group">
+                        <label>5. Qual área da vida quer focar?</label>
+                        <select name="area" required>
+                            <option value="">Selecione...</option>
+                            <option value="amor">Amor e relacionamentos</option>
+                            <option value="trabalho">Trabalho e carreira</option>
+                            <option value="espiritualidade">Espiritualidade</option>
+                            <option value="geral">Vida geral</option>
+                        </select>
+                    </div>
+
+                    <!-- Question 6 -->
+                    <div class="form-group">
+                        <label>6. Você já conhece numerologia?</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="numerologia" value="sim"> Sim, bem</label>
+                            <label><input type="radio" name="numerologia" value="pouco"> Um pouco</label>
+                            <label><input type="radio" name="numerologia" value="nao"> Não, é novidade</label>
+                        </div>
+                    </div>
+
+                    <!-- Question 7 -->
+                    <div class="form-group">
+                        <label>7. Que tipo de leitura mais te atrai?</label>
+                        <select name="reading" required>
+                            <option value="">Selecione...</option>
+                            <option value="energetica">Energética e espiritual</option>
+                            <option value="numerologica">Numerológica</option>
+                            <option value="cabalistica">Cabalística</option>
+                            <option value="relacional">Relacional (casais)</option>
+                            <option value="prosperity">Prosperidade</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Descobrir Meu Mapa</button>
+                </form>
+            </section>
+
+            <!-- Result Section -->
+            <section id="resultSection" class="result-section" style="display: none;">
+                <h2>Seu Mapa Recomendado:</h2>
+                <div id="resultContent" class="result-content"></div>
+                <button class="btn-whatsapp" id="whatsappBtn">
+                    📱 Falar com Rochana no WhatsApp
+                </button>
+            </section>
+
+            <!-- All Maps Section -->
+            <section class="all-maps">
+                <h2>Conheça Todos os Nossos Mapas</h2>
+                <div class="maps-grid">
+                    <!-- Map 1 -->
+                    <div class="map-card">
+                        <div class="map-emoji">✨</div>
+                        <h3>Mapa Despertar da Essência</h3>
+                        <p>Uma leitura energética e espiritual que aborda a aura, os sete chakras, possíveis bloqueios energéticos e áreas que merecem atenção, como amor, família, trabalho e vida pessoal. Inclui sugestões de meditações e práticas de equilíbrio.</p>
+                    </div>
+
+                    <!-- Map 2 -->
+                    <div class="map-card">
+                        <div class="map-emoji">🔮</div>
+                        <h3>Mapa Numerológico da Essência</h3>
+                        <p>Uma análise baseada no nome completo e na data de nascimento, explorando características pessoais, talentos, desafios, missão de vida, ciclos e caminhos de desenvolvimento.</p>
+                    </div>
+
+                    <!-- Map 3 -->
+                    <div class="map-card">
+                        <div class="map-emoji">💜</div>
+                        <h3>Mapa Numerológico Cabalístico</h3>
+                        <p>Uma leitura numerológica baseada nas correspondências entre letras e números, trazendo reflexões sobre essência, personalidade, motivação interior, aprendizados, relacionamentos e prosperidade.</p>
+                    </div>
+
+                    <!-- Map 4 -->
+                    <div class="map-card">
+                        <div class="map-emoji">❤️</div>
+                        <h3>Mapa das Almas Gêmeas</h3>
+                        <p>Uma análise simbólica da conexão entre duas pessoas, utilizando nomes e datas de nascimento. Explora afinidades, diferenças, desafios, aprendizados e possibilidades de crescimento na relação.</p>
+                    </div>
+
+                    <!-- Map 5 -->
+                    <div class="map-card">
+                        <div class="map-emoji">💞</div>
+                        <h3>Matriz do Destino</h3>
+                        <p>Uma representação gráfica e interpretativa dos números relacionados à data de nascimento, explorando diferentes áreas da vida, como amor, família, trabalho, prosperidade, talentos e desafios.</p>
+                    </div>
+
+                    <!-- Map 6 -->
+                    <div class="map-card">
+                        <div class="map-emoji">💰</div>
+                        <h3>Mapa da Prosperidade</h3>
+                        <p>Uma leitura voltada à relação com dinheiro, trabalho, merecimento e desenvolvimento pessoal, trazendo reflexões sobre hábitos, crenças e possibilidades de organização e crescimento.</p>
+                    </div>
+
+                    <!-- Map 7 -->
+                    <div class="map-card">
+                        <div class="map-emoji">🌿</div>
+                        <h3>Mapa Energético e Espiritual</h3>
+                        <p>Uma leitura simbólica da energia pessoal, com reflexões sobre equilíbrio emocional, espiritualidade, proteção energética, relações e práticas para fortalecer o bem-estar.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p><strong>Rochana Balestrin Zanatta</strong></p>
+            <p>RBZ Terapias - Conexão com a Alma 💜</p>
+            <a href="https://wa.me/5549933801448?text=Olá%20Rochana!%20Gostaria%20de%20saber%20mais%20sobre%20os%20mapas." class="footer-whatsapp">
+                📱 WhatsApp: (49) 9 3380-1448
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
